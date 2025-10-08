@@ -71,6 +71,7 @@ const BlogsSection = () => {
           {blogsData.map((blog) => {
             return (
                 <UpdateFollower
+                className="mx-5"
                 key={blog.id}
                 mouseOptions={{
                     backgroundColor: "black",
